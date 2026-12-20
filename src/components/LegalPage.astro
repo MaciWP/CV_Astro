@@ -1,0 +1,90 @@
+---
+/**
+ * Legal notice and privacy page, shared by /legal (en) and /{es,fr,de}/legal.
+ * Text lives in the locale files under `legal.*`; contact comes from profile.ts.
+ * No NIF or postal address on purpose: a personal, non-commercial CV.
+ * @file src/components/LegalPage.astro
+ */
+import Layout from '../layouts/Layout.astro';
+import { messages, normalizeLang, DATE_LOCALE } from '../i18n';
+import { SITE_URL, profile } from '../data/profile';
+import { LEGAL_REVISED } from '../utils/seo';
+
+export interface Props {
+  lang: string;
+}
+
+const { lang } = Astro.props;
+const t = messages(lang).legal;
+const path = lang === 'en' ? '/legal' : `/${lang}/legal`;
+
+const REVISED = new Date(LEGAL_REVISED);
+const revised = new Intl.DateTimeFormat(DATE_LOCALE[normalizeLang(lang)], {
+  day: 'numeric',
+  month: 'long',
+  year: 'numeric',
+  timeZone: 'UTC',
+}).format(REVISED);
+
+const linkClass = 'text-accessible-brand-red underline underline-offset-2';
+const sections = [
+  { heading: t.dataHeading, body: t.dataBody },
+  { heading: t.emailHeading, body: t.emailBody },
+];
+---
+
+<Layout title={t.meta.title} description={t.meta.description} lang={lang} canonicalUrl={`${SITE_URL}${path}`} cvHead={false}>
+  <article class="legal-page mx-auto">
+    <h1 class="text-3xl sm:text-4xl font-bold tracking-tight mb-8">{t.title}</h1>
+
+    <h2>{t.ownerHeading}</h2>
+    <p>
+      {t.ownerBody} <a href={`mailto:${profile.email}`} class={linkClass}>{profile.email}</a>.
+    </p>
+
+    {
+      sections.map((s) => (
+        <Fragment>
+          <h2>{s.heading}</h2>
+          <p>{s.body}</p>
+        </Fragment>
+      ))
+    }
+
+    <h2>{t.hostingHeading}</h2>
+    <p>
+      {t.hostingBody}
+      <a href="https://www.cloudflare.com/privacypolicy/" class={linkClass} rel="noopener">{t.cdnLink}</a>,
+      <a href="https://www.netlify.com/privacy/" class={linkClass} rel="noopener">{t.hostingLink}</a>.
+    </p>
+
+    <h2>{t.rightsHeading}</h2>
+    <p>
+      {t.rightsBody}
+      <a href="https://www.aepd.es/" class={linkClass} rel="noopener">aepd.es</a>.
+    </p>
+
+    <h2>{t.objectHeading}</h2>
+    <p>{t.objectBody}</p>
+
+    <p class="text-sm text-light-text-secondary dark:text-dark-text-secondary mt-10">
+      {t.updated}: <time datetime={REVISED.toISOString().slice(0, 10)}>{revised}</time>
+    </p>
+  </article>
+</Layout>
+
+<style>
+  .legal-page {
+    max-width: 65ch;
+    line-height: 1.65;
+  }
+  .legal-page h2 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 2rem 0 0.5rem;
+    line-height: 1.3;
+  }
+  .legal-page p {
+    margin: 0 0 1rem;
+  }
+</style>

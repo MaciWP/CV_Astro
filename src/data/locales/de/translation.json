@@ -57,7 +57,8 @@
     "references": "Referenzen und Arbeitszeugnisse auf Anfrage verfügbar",
     "backToTop": "Nach oben",
     "downloadCvLabel": "Lebenslauf herunterladen (PDF)",
-    "downloadCv": "Lebenslauf herunterladen"
+    "downloadCv": "Lebenslauf herunterladen",
+    "legal": "Rechtliche Hinweise und Datenschutz"
   },
   "navbar": {
     "downloadCV": "CV laden",
@@ -111,9 +112,36 @@
     "meta": {
       "title": "Blog: Claude Code und KI-Agenten — Oriol Macias",
       "description": "Notizen von Oriol Macias aus echten Projekten zu Claude Code und KI-Coding-Agenten: was funktioniert, was scheitert und warum."
+    },
+    "author": {
+      "heading": "Über den Autor",
+      "viewCv": "Lebenslauf ansehen",
+      "contact": "E-Mail schreiben"
     }
   },
   "faq": {
     "title": "Häufig gestellte Fragen"
+  },
+  "legal": {
+    "meta": {
+      "title": "Rechtliche Hinweise und Datenschutz — Oriol Macias",
+      "description": "Wer oriolmacias.dev betreibt, welche personenbezogenen Daten die Website verarbeitet und Ihre Rechte nach der DSGVO."
+    },
+    "title": "Rechtliche Hinweise und Datenschutz",
+    "ownerHeading": "Wer diese Website betreibt",
+    "ownerBody": "oriolmacias.dev ist der persönliche Lebenslauf und Blog von Oriol Macias, einer Privatperson mit Wohnsitz in Madrid (Spanien). Die Website verkauft nichts und bietet keine kostenpflichtigen Leistungen an. Kontakt:",
+    "dataHeading": "Welche Daten verarbeitet werden",
+    "dataBody": "Ich nutze keine Analyse-Tools, keine Werbe-Tracker und keine Formulare, und die Website selbst setzt keine Cookies; Schriften und Bilder kommen von dieser Domain. Ihr Browser speichert auf Ihrem Gerät Ihre Wahl zwischen hellem und dunklem Design sowie eine Offline-Kopie der Seiten. Die einzigen personenbezogenen Daten, die bei Ihrem Besuch verarbeitet werden, sind die technischen Verbindungsdaten, die die unten beschriebenen Auslieferungs- und Hosting-Anbieter verarbeiten.",
+    "emailHeading": "Wenn Sie mir schreiben",
+    "emailBody": "E-Mails landen in meinem Gmail-Konto, daher speichert Google sie als mein E-Mail-Anbieter. Ich nutze Ihre Adresse und Ihre Nachricht nur, um Ihnen zu antworten und die angesprochene Gelegenheit zu bearbeiten, und gebe sie an niemanden sonst weiter. Ich bewahre sie auf, solange unser Austausch oder diese Gelegenheit läuft, und lösche sie, wenn er endet, oder früher, wenn Sie es wünschen. Rechtsgrundlage: mein berechtigtes Interesse an der Beantwortung Ihrer Nachricht (Art. 6 Abs. 1 lit. f DSGVO).",
+    "hostingHeading": "Hosting und Auslieferung",
+    "hostingBody": "Die Seiten werden über Cloudflare, Inc. ausgeliefert und bei Netlify, Inc. gehostet; beide handeln als meine Dienstleister. Sie verarbeiten technische Verbindungsdaten wie Ihre IP-Adresse in ihren Logs, um die Website bereitzustellen und vor Missbrauch zu schützen, und Cloudflare kann ein unbedingt erforderliches Sicherheits-Cookie setzen, wenn es eine Anfrage auf Bots prüfen muss. Rechtsgrundlage: mein berechtigtes Interesse an einer sicheren Website (Art. 6 Abs. 1 lit. f DSGVO). Die Logs werden so lange gespeichert, wie es der jeweilige Anbieter festlegt. Beide können diese Daten außerhalb der EU übermitteln, mit den in ihren Datenschutzinformationen beschriebenen Garantien:",
+    "hostingLink": "Netlify",
+    "rightsHeading": "Ihre Rechte",
+    "rightsBody": "Sie können Auskunft, Berichtigung, Löschung oder Einschränkung der Verarbeitung Ihrer Daten verlangen, indem Sie an die obige Adresse schreiben. Außerdem können Sie sich bei der spanischen Datenschutzbehörde (AEPD) beschweren:",
+    "updated": "Zuletzt aktualisiert",
+    "cdnLink": "Cloudflare",
+    "objectHeading": "Widerspruchsrecht",
+    "objectBody": "Sie können der hier beschriebenen Verarbeitung, die auf berechtigtem Interesse beruht, jederzeit widersprechen. Teilen Sie es mir per E-Mail mit, auch schon in Ihrer ersten Nachricht, und ich verarbeite Ihre Daten nicht weiter, es sei denn, zwingende schutzwürdige Gründe überwiegen Ihre Interessen."
   }
 }

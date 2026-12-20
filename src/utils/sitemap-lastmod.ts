@@ -3,8 +3,9 @@
  * @file src/utils/sitemap-lastmod.ts
  *
  * A post's lastmod is its updatedDate, else its pubDate; a blog index takes the
- * newest post of its language or CONTENT_REVISED, whichever is later; every
- * other page takes CONTENT_REVISED. Google
+ * newest post of its language or CONTENT_REVISED, whichever is later; a page in
+ * `pages` (keyed by its language-neutral path, e.g. '/legal') takes its own date;
+ * every other page takes CONTENT_REVISED. Google
  * uses lastmod only when it is accurate, so one global date for every URL told
  * it nothing had changed. astro.config.mjs cannot call getCollection, so the
  * dates come from the Markdown frontmatter.
@@ -52,9 +53,17 @@ const BLOG_PATH = /^(?:\/(es|fr|de))?\/blog(?:\/(.+?))?\/?$/;
  * is not a post, and is a floor for blog indexes: their title and copy change with
  * site-wide revisions too.
  */
-export function lastmodFor(url: string, posts: PostDate[], fallback: string): string {
+export function lastmodFor(
+  url: string,
+  posts: PostDate[],
+  fallback: string,
+  pages: Record<string, string> = {},
+): string {
   const floor = new Date(fallback).toISOString();
-  const match = new URL(url).pathname.match(BLOG_PATH);
+  const pathname = new URL(url).pathname;
+  const page = pages[pathname.replace(/^\/(es|fr|de)(?=\/|$)/, '').replace(/\/$/, '') || '/'];
+  if (page) return new Date(page).toISOString();
+  const match = pathname.match(BLOG_PATH);
   if (!match) return floor;
   const [, lang = 'en', slug] = match;
   const own = posts.filter((p) => p.lang === lang && (!slug || p.slug === slug)).map((p) => p.date);
