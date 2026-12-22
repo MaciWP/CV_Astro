@@ -24,7 +24,7 @@
   "engines": {
     "node": ">=24"
   },
-  "packageManager": "pnpm@11.7.0",
+  "packageManager": "pnpm@11.29.1",
   "scripts": {
     "generate-images": "node scripts/generate-profile-images.js",
     "dev": "node scripts/dev.js",
@@ -43,7 +43,7 @@
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.20",
-    "@astrojs/sitemap": "^3.7.7",
+    "@astrojs/sitemap": "^3.7.8",
     "@playform/compress": "^0.2.6",
     "astro": "catalog:"
   },
@@ -51,16 +51,16 @@
     "@astrojs/check": "^0.9.12",
     "@eslint/js": "^10.0.1",
     "@tailwindcss/vite": "^4.3.5",
-    "@typescript-eslint/eslint-plugin": "^8.74.0",
-    "@typescript-eslint/parser": "^8.74.0",
-    "eslint": "^10.16.0",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "^8.76.0",
+    "eslint": "^10.17.0",
     "eslint-plugin-astro": "^3.2.3",
     "globals": "^17.15.0",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.6",
     "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "vite": "^8.4.1",
+    "vite": "^8.4.4",
     "vitest": "^5.1.2",
     "wcag-contrast": "^3.0.0"
   }

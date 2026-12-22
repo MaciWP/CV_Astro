@@ -79,9 +79,9 @@ const spanishCities = ["madrid", "barcelona"];
             <div itemprop="jobTitle">{copy.jobTitle}</div>
             <div itemprop="description">{copy.description}</div>
             <div itemprop="email">{profile.email}</div>
-            <a itemprop="url" href={SITE_URL}>{SITE_URL}</a>
-            <a itemprop="sameAs" href={profile.github}>GitHub</a>
-            <a itemprop="sameAs" href={profile.linkedin}>LinkedIn</a>
+            <link itemprop="url" href={SITE_URL} />
+            <link itemprop="sameAs" href={profile.github} />
+            <link itemprop="sameAs" href={profile.linkedin} />
         </div>
     </div>
 </Layout>
