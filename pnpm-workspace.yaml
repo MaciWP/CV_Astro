@@ -15,10 +15,14 @@ allowBuilds:
 # astro (plus its Vite and advisories) next to ours; pin it to the project's astro
 # through the catalog (package.json uses `catalog:` too; Dependabot updates catalogs).
 catalog:
-  astro: ^7.4.14
+  astro: ^7.5.2
 
 overrides:
   '@playform/compress>astro': 'catalog:'
   sharp: ^0.35.5
   svgo: ^4.1.0
   deepmerge-ts: ^8.0.2
+  # svgo 4.1.0 and css-select 6 still ask for css-what 7, which has three open advisories.
+  # 8 keeps the same API and is ESM-only, which is how the build loads svgo. Build-time
+  # only. Drop it once both resolve >= 8.1.0 on their own.
+  'css-what@^7.0.0': ^8.1.0
