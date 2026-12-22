@@ -37,6 +37,8 @@ export interface Props {
   noindex?: boolean;
   /** Open Graph type — "website" (default) for pages, "article" for blog posts. */
   ogType?: string;
+  /** CV head extras: portrait LCP preload + ProfilePage JSON-LD. Off for pages about something else (legal). */
+  cvHead?: boolean;
 }
 
 const {
@@ -47,9 +49,11 @@ const {
   canonicalUrl,
   noindex = false,
   ogType = "website",
+  cvHead = true,
 } = Astro.props;
 
 const { footer } = messages(lang);
+const legalHref = lang === "en" ? "/legal" : `/${lang}/legal`;
 
 // Open Graph locale per language (BCP-47 → OG locale format)
 const OG_LOCALES: Record<string, string> = {
@@ -109,15 +113,17 @@ const isMultilingualPage =
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- LCP Image Preload - WebP is smaller (8.6KB vs 13KB AVIF) -->
-    <link
-      rel="preload"
-      as="image"
-      href="/images/oriol_macias-320.webp"
-      imagesrcset="/images/oriol_macias-320.webp 320w, /images/oriol_macias-480.webp 480w"
-      imagesizes="(max-width: 639px) 280px, 320px"
-      type="image/webp"
-      fetchpriority="high"
-    />
+    {cvHead && (
+      <link
+        rel="preload"
+        as="image"
+        href="/images/oriol_macias-320.webp"
+        imagesrcset="/images/oriol_macias-320.webp 320w, /images/oriol_macias-480.webp 480w"
+        imagesizes="(max-width: 639px) 280px, 320px"
+        type="image/webp"
+        fetchpriority="high"
+      />
+    )}
 
     <!-- Prevent theme flash - must be early -->
     <script is:inline data-cfasync="false">
@@ -292,7 +298,7 @@ const isMultilingualPage =
          Search traffic comes from Search Console (monthly report workflow). -->
 
     <!-- ProfilePage Structured Data (Person as mainEntity) -->
-    <JsonLd data={profilePageSchema} pretty />
+    {cvHead && <JsonLd data={profilePageSchema} pretty />}
 
     <!-- WebSite Structured Data for better indexation -->
     <JsonLd data={websiteSchema} pretty />
@@ -351,6 +357,12 @@ const isMultilingualPage =
                   <p class="text-xs text-light-text-secondary dark:text-dark-text-secondary">
                     {footer.references}
                   </p>
+                  <a
+                    href={legalHref}
+                    class="text-xs py-1 self-center md:self-start text-light-text-secondary dark:text-dark-text-secondary underline underline-offset-2"
+                  >
+                    {footer.legal}
+                  </a>
                 </div>
                 <!-- Back to top — true center column -->
                 <a

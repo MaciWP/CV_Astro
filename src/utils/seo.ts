@@ -291,6 +291,9 @@ export function generatePersonStructuredData(): PersonSchema {
  */
 export const CONTENT_REVISED = "2026-10-26T00:00:00Z";
 
+/** Last revision of the legal notice (/legal and /{es,fr,de}/legal). Bump when its text changes. */
+export const LEGAL_REVISED = "2026-12-20T00:00:00Z";
+
 interface ProfilePageSchema {
     "@context": string;
     "@type": "ProfilePage";

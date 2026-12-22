@@ -57,7 +57,8 @@
     "references": "Referencias y certificados de trabajo disponibles a petición",
     "backToTop": "Volver arriba",
     "downloadCvLabel": "Descargar CV en formato PDF",
-    "downloadCv": "Descargar CV"
+    "downloadCv": "Descargar CV",
+    "legal": "Aviso legal y privacidad"
   },
   "navbar": {
     "downloadCV": "Descargar CV",
@@ -111,9 +112,36 @@
     "meta": {
       "title": "Blog: Claude Code, agentes de IA y Python — Oriol Macias",
       "description": "Notas de Oriol Macias sobre Claude Code, agentes de IA para programar y Python para monitorizar equipos con SNMP, sacadas de proyectos reales."
+    },
+    "author": {
+      "heading": "Sobre el autor",
+      "viewCv": "Ver mi CV",
+      "contact": "Escríbeme"
     }
   },
   "faq": {
     "title": "Preguntas Frecuentes"
+  },
+  "legal": {
+    "meta": {
+      "title": "Aviso legal y privacidad — Oriol Macias",
+      "description": "Quién gestiona oriolmacias.dev, qué datos personales trata la web y tus derechos según el RGPD."
+    },
+    "title": "Aviso legal y privacidad",
+    "ownerHeading": "Quién gestiona esta web",
+    "ownerBody": "oriolmacias.dev es el CV y el blog personal de Oriol Macias, persona física con residencia en Madrid (España). No vende nada ni ofrece servicios de pago. Contacto:",
+    "dataHeading": "Qué datos se tratan",
+    "dataBody": "No uso analítica, rastreadores publicitarios ni formularios, y la propia web no instala cookies; las fuentes y las imágenes se sirven desde este dominio. Tu navegador guarda en tu dispositivo el tema claro u oscuro que elijas y una copia sin conexión de las páginas. Los únicos datos personales que se tratan cuando visitas la web son los datos técnicos de conexión que gestionan los proveedores de distribución y alojamiento descritos más abajo.",
+    "emailHeading": "Si me escribes",
+    "emailBody": "Los correos llegan a mi cuenta de Gmail, así que Google los almacena como mi proveedor de correo. Uso tu dirección y tu mensaje solo para responderte y atender tu consulta o la oportunidad que me planteas, y no los comparto con nadie más. Los conservo mientras dure la conversación o esa oportunidad y los borro cuando termina, o antes si me lo pides. Base jurídica: mi interés legítimo en responder a tu mensaje (art. 6.1.f del RGPD).",
+    "hostingHeading": "Alojamiento y distribución",
+    "hostingBody": "Las páginas se distribuyen a través de Cloudflare, Inc. y se alojan en Netlify, Inc., que actúan como mis proveedores de servicios. Ambas tratan datos técnicos de conexión, como tu dirección IP, en sus registros para servir la web y protegerla de abusos, y Cloudflare puede instalar una cookie de seguridad estrictamente necesaria si tiene que comprobar que una petición no viene de un bot. Base jurídica: mi interés legítimo en mantener una web segura (art. 6.1.f del RGPD). Los registros se conservan durante los plazos que fija cada proveedor. Ambas pueden transferir estos datos fuera de la UE con las garantías que describen en su información de privacidad:",
+    "hostingLink": "Netlify",
+    "rightsHeading": "Tus derechos",
+    "rightsBody": "Puedes pedir el acceso, la rectificación o la supresión de tus datos, o la limitación de su tratamiento, escribiendo a la dirección de arriba. También puedes reclamar ante la Agencia Española de Protección de Datos (AEPD):",
+    "updated": "Última actualización",
+    "cdnLink": "Cloudflare",
+    "objectHeading": "Derecho de oposición",
+    "objectBody": "Puedes oponerte en cualquier momento al tratamiento descrito aquí, que se basa en el interés legítimo. Dímelo en un correo, también en el primero que me envíes, y dejaré de tratar tus datos salvo que existan motivos legítimos imperiosos que prevalezcan sobre tus intereses."
   }
 }

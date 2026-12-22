@@ -23,6 +23,15 @@ describe("lastmodFor", () => {
         expect(lastmodFor(`${SITE}/es/blog/`, posts, "2026-06-15T00:00:00Z")).toBe("2026-06-20T00:00:00.000Z");
     });
 
+    it("gives a page in `pages` its own date in every language", () => {
+        const pages = { "/legal": "2026-12-20T00:00:00Z" };
+        for (const path of ["/legal", "/es/legal", "/fr/legal/", "/de/legal"]) {
+            expect(lastmodFor(`${SITE}${path}`, posts, FALLBACK, pages)).toBe("2026-12-20T00:00:00.000Z");
+        }
+        expect(lastmodFor(`${SITE}/`, posts, FALLBACK, pages)).toBe("2026-10-26T00:00:00.000Z");
+        expect(lastmodFor(`${SITE}/blog/old-post`, posts, FALLBACK, pages)).toBe("2026-06-18T00:00:00.000Z");
+    });
+
     it("never dates a blog index before the site-wide revision", () => {
         expect(lastmodFor(`${SITE}/es/blog`, posts, FALLBACK)).toBe("2026-10-26T00:00:00.000Z");
         expect(lastmodFor(`${SITE}/fr/blog`, posts, FALLBACK)).toBe("2026-10-26T00:00:00.000Z");

@@ -57,7 +57,8 @@
     "references": "References and work certificates available upon request",
     "backToTop": "Back to top",
     "downloadCvLabel": "Download CV in PDF format",
-    "downloadCv": "Download CV"
+    "downloadCv": "Download CV",
+    "legal": "Legal notice & privacy"
   },
   "navbar": {
     "downloadCV": "Download CV",
@@ -111,9 +112,36 @@
     "meta": {
       "title": "Blog: Claude Code, AI agents and Python — Oriol Macias",
       "description": "Notes by Oriol Macias on Claude Code, AI coding agents, and Python for industrial monitoring with SNMP, drawn from real projects."
+    },
+    "author": {
+      "heading": "About the author",
+      "viewCv": "View my CV",
+      "contact": "Email me"
     }
   },
   "faq": {
     "title": "Frequently Asked Questions"
+  },
+  "legal": {
+    "meta": {
+      "title": "Legal notice and privacy — Oriol Macias",
+      "description": "Who runs oriolmacias.dev, what personal data the site processes and your rights under the GDPR."
+    },
+    "title": "Legal notice and privacy",
+    "ownerHeading": "Who runs this site",
+    "ownerBody": "oriolmacias.dev is the personal CV and blog of Oriol Macias, a private individual based in Madrid, Spain. It sells nothing and offers no paid services. Contact:",
+    "dataHeading": "What data is processed",
+    "dataBody": "I use no analytics, no advertising trackers and no forms, and the site itself sets no cookies; fonts and images are served from this domain. Your browser keeps your light/dark theme choice and an offline copy of the pages on your device. The only personal data processed when you visit is the technical connection data handled by the delivery and hosting providers described below.",
+    "emailHeading": "If you email me",
+    "emailBody": "Emails reach my Gmail account, so Google stores them as my email provider. I use your address and your message only to reply to you and to handle the opportunity you write about, and I share them with no one else. I keep them while our conversation or that opportunity is ongoing and delete them when it ends, or earlier if you ask. Legal basis: my legitimate interest in answering your message (Art. 6(1)(f) GDPR).",
+    "hostingHeading": "Hosting and delivery",
+    "hostingBody": "Pages are delivered through Cloudflare, Inc. and hosted by Netlify, Inc., which act as my service providers. Both process technical connection data such as your IP address in their logs to deliver the site and protect it from abuse, and Cloudflare may set a strictly necessary security cookie if it has to check a request for bots. Legal basis: my legitimate interest in running a secure website (Art. 6(1)(f) GDPR). Logs are kept for the periods each provider sets. Both may transfer this data outside the EU under the safeguards they describe in their privacy information:",
+    "hostingLink": "Netlify",
+    "rightsHeading": "Your rights",
+    "rightsBody": "You can ask to access, correct or delete your data, or to restrict its processing, by writing to the address above. You can also lodge a complaint with the Spanish Data Protection Agency (AEPD):",
+    "updated": "Last updated",
+    "cdnLink": "Cloudflare",
+    "objectHeading": "Right to object",
+    "objectBody": "You can object at any time to the processing described here, which is based on legitimate interest. Tell me in an email, including your first one, and I will stop processing your data unless there are compelling legitimate grounds that override your interests."
   }
 }

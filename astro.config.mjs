@@ -9,7 +9,7 @@ import sitemap from '@astrojs/sitemap';
 import compress from '@playform/compress';
 import tailwindcss from '@tailwindcss/vite';
 import { fileURLToPath } from 'node:url';
-import { CONTENT_REVISED } from './src/utils/seo';
+import { CONTENT_REVISED, LEGAL_REVISED } from './src/utils/seo';
 import { lastmodFor, readPostDates } from './src/utils/sitemap-lastmod';
 import { SITE_URL } from './src/data/profile';
 
@@ -50,7 +50,7 @@ export default defineConfig({
       // hand on real content changes (same source as ProfilePage dateModified).
       // changefreq/priority omitted on purpose — Google (and Astro docs) ignore them.
       serialize(item) {
-        item.lastmod = lastmodFor(item.url, POST_DATES, CONTENT_REVISED);
+        item.lastmod = lastmodFor(item.url, POST_DATES, CONTENT_REVISED, { '/legal': LEGAL_REVISED });
         return item;
       },
       i18n: {

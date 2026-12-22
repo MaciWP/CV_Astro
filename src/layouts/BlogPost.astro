@@ -12,7 +12,7 @@ import JsonLd from '../components/JsonLd.astro';
 import BlogFeedLink from '../components/BlogFeedLink.astro';
 import { blogUrl } from '../utils/blog';
 import { messages, normalizeLang, DATE_LOCALE } from '../i18n';
-import { SITE_URL } from '../data/profile';
+import { SITE_URL, profile } from '../data/profile';
 
 export interface Props {
   lang: string;
@@ -44,7 +44,7 @@ const {
 
 const canonical = `${SITE_URL}${blogUrl(lang, slug)}`;
 
-const t = messages(lang).blog;
+const { blog: t, header, footer } = messages(lang);
 
 // Deterministic at build time (formats the fixed frontmatter date, not "now").
 const fmt = new Intl.DateTimeFormat(DATE_LOCALE[normalizeLang(lang)], {
@@ -56,6 +56,7 @@ const displayDate = fmt.format(pubDate);
 const displayUpdated = updatedDate ? fmt.format(updatedDate) : null;
 
 const backHref = lang === 'en' ? '/blog' : `/${lang}/blog`;
+const homeHref = lang === 'en' ? '/' : `/${lang}`;
 
 // BlogPosting structured data (author "Oriol Macias", per the SEO brief).
 const blogPostingSchema = {
@@ -144,6 +145,28 @@ const xDefaultLang = translations.includes('en') ? 'en' : translations[0];
     <div class="post-prose">
       <slot />
     </div>
+
+    <aside
+      class="mt-12 pt-6 border-t border-light-border dark:border-dark-border"
+      aria-labelledby="post-author-heading"
+    >
+      <h2 id="post-author-heading" class="text-lg font-semibold mb-2">{t.author.heading}</h2>
+      <p class="text-light-text-secondary dark:text-dark-text-secondary">
+        <strong class="text-light-text dark:text-dark-text">{header.fullName}</strong> · {header.jobTitle} · {header.noticePeriod}
+      </p>
+      <div class="flex flex-wrap gap-3 mt-4">
+        <a href={homeHref} class="inline-flex items-center h-10 px-4 text-sm font-medium no-underline transition-colors border border-light-border dark:border-dark-border text-light-text dark:text-dark-text hover:border-brand-red hover:text-brand-red dark:hover:text-red-400">{t.author.viewCv}</a>
+        <a
+          href="/OriolMacias_CV.pdf"
+          download="OriolMacias_CV.pdf"
+          aria-label={footer.downloadCvLabel}
+          class="inline-flex items-center h-10 px-4 text-sm font-medium no-underline transition-colors bg-brand-red text-white hover:bg-red-700 dark:hover:bg-red-600"
+        >
+          {footer.downloadCv}
+        </a>
+        <a href={`mailto:${profile.email}`} class="inline-flex items-center h-10 px-4 text-sm font-medium no-underline transition-colors border border-light-border dark:border-dark-border text-light-text dark:text-dark-text hover:border-brand-red hover:text-brand-red dark:hover:text-red-400">{t.author.contact}</a>
+      </div>
+    </aside>
   </article>
 </Layout>
 
