@@ -6,7 +6,7 @@
 From systems administration to backend engineering. For the past several years I have built integration software connecting heterogeneous external systems and DCIM platforms across data-center infrastructure. I work with AI every day: Claude Code as a daily tool, integrating LLMs into real products, and building my own engineering tooling (Poneglyph). Continuously learning, and open to relocating to Switzerland.
 
 **Experience**
-- **Senior Backend Developer** — Bjumper (2018–Present)
+- **Senior Backend Developer** — Bjumper (2019–Present)
   - Industrial protocol integration: SNMP, Modbus, BACnet
   - Bidirectional integrations between heterogeneous systems and DCIM platforms (e.g. iTRACS)
   - ETL microservices and REST APIs (Django REST Framework, FastAPI)
@@ -36,13 +36,13 @@ From systems administration to backend engineering. For the past several years I
 **Languages**
 - Spanish: Native
 - Catalan: Native
-- English: Professional working proficiency (B2)
+- English: Professional working proficiency (B1-B2)
 - German: Beginner (A1), actively learning
 
 **Availability**
 - Work authorization: EU citizen; eligible for a Swiss B-permit
 - Location: Madrid, Spain — open to relocating to Switzerland (Zurich, Basel, Geneva, Lausanne) or roles in Spain
-- Availability: immediate (no notice period)
+- Availability: 15 days' notice
 - Employment: Full-time, remote-friendly
 
 ## Pages

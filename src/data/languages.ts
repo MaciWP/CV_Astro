@@ -52,7 +52,7 @@ const languagesData = [
             fr: "Compétence Professionnelle",
             de: "Berufliche Kompetenz"
         },
-        badge: "B2",
+        badge: "B1-B2",
         percent: 75
     },
     {

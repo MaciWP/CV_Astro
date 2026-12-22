@@ -21,10 +21,10 @@ const experiencesData = [
         company: "Bjumper",
         companyUrl: "https://www.bjumper.com/",
         period: {
-            en: "2018 - Present",
-            es: "2018 - Actualidad",
-            fr: "2018 - Présent",
-            de: "2018 - Heute"
+            en: "2019 - Present",
+            es: "2019 - Actualidad",
+            fr: "2019 - Présent",
+            de: "2019 - Heute"
         },
         keyResponsibilities: {
             en: [

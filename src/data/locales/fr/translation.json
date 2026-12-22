@@ -15,8 +15,8 @@
     "locationShort": "Madrid",
     "relocation": "Ouvert à la relocalisation en Suisse",
     "relocationShort": "Ouvert à CH",
-    "noticePeriod": "Disponible immédiatement",
-    "noticePeriodShort": "Immédiate",
+    "noticePeriod": "Disponible avec un préavis de 15 jours",
+    "noticePeriodShort": "Préavis de 15 jours",
     "bornIn": "Né en",
     "coverLetterShort": "Lettre"
   },
