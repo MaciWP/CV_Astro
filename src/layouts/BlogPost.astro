@@ -247,6 +247,10 @@ const xDefaultLang = translations.includes('en') ? 'en' : translations[0];
     font-size: 0.9rem;
     line-height: 1.5;
   }
+  /* github-dark paints comments #6a737d: 3.05:1 on its own background, AA needs 4.5:1. */
+  .post-prose :global(.astro-code span[style*="#6A737D" i]) {
+    color: #959da5 !important;
+  }
   .post-prose :global(blockquote) {
     border-left: 3px solid #d83333;
     padding-left: 1rem;
