@@ -102,7 +102,7 @@ const xDefaultLang = translations.includes('en') ? 'en' : translations[0];
     }
   </Fragment>
 
-  <article class="blog-post mx-auto">
+  <article>
     <a
       href={backHref}
       class="inline-flex items-center gap-1 text-sm font-medium text-accessible-brand-red hover:underline mb-8"
@@ -124,7 +124,7 @@ const xDefaultLang = translations.includes('en') ? 'en' : translations[0];
     }
 
     <header class="mb-8">
-      <h1 class="text-3xl sm:text-4xl font-bold tracking-tight mb-3">{title}</h1>
+      <h1 class="text-3xl sm:text-4xl font-bold tracking-tight mb-3 hyphens-auto wrap-anywhere">{title}</h1>
       <div class="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-light-text-secondary dark:text-dark-text-secondary">
         <time datetime={pubDate.toISOString()}>{displayDate}</time>
         {displayUpdated && <span>· {t.updated} {displayUpdated}</span>}
@@ -171,15 +171,18 @@ const xDefaultLang = translations.includes('en') ? 'en' : translations[0];
 </Layout>
 
 <style>
-  /* Reading column: ~65ch, comfortable line-height, site fonts, dark/light. */
-  .blog-post {
-    max-width: 65ch;
-  }
-
+  /* Posts fill the same container as the CV (Layout's max-w-5xl). The lines are long,
+     so from lg up the text is larger and looser. */
   .post-prose {
     line-height: 1.65;
     color: #1f2937; /* light-text */
     font-size: 1.0625rem;
+  }
+  @media (min-width: 1024px) {
+    .post-prose {
+      font-size: 1.1875rem;
+      line-height: 1.75;
+    }
   }
   :global(.dark) .post-prose {
     color: #f9fafb; /* dark-text */
@@ -232,6 +235,7 @@ const xDefaultLang = translations.includes('en') ? 'en' : translations[0];
     padding: 0.15em 0.4em;
     font-size: 0.9em;
     border-radius: 0; /* sharp corners */
+    overflow-wrap: anywhere;
     font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   }
   :global(.dark) .post-prose :global(:not(pre) > code) {
@@ -250,6 +254,19 @@ const xDefaultLang = translations.includes('en') ? 'en' : translations[0];
   /* github-dark paints comments #6a737d: 3.05:1 on its own background, AA needs 4.5:1. */
   .post-prose :global(.astro-code span[style*="#6A737D" i]) {
     color: #959da5 !important;
+  }
+  .post-prose :global(table) {
+    width: 100%;
+    margin: 0 0 1.5rem;
+    border-collapse: collapse;
+  }
+  .post-prose :global(:is(th, td)) {
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #d1d5db;
+    text-align: left;
+  }
+  :global(.dark) .post-prose :global(:is(th, td)) {
+    border-color: #374151;
   }
   .post-prose :global(blockquote) {
     border-left: 3px solid #d83333;
