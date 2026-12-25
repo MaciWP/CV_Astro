@@ -289,7 +289,7 @@ export function generatePersonStructuredData(): PersonSchema {
  * ProfilePage validator rejected ("fecha y hora no válida"). Bump this by hand
  * when the CV content changes meaningfully.
  */
-export const CONTENT_REVISED = "2026-10-26T00:00:00Z";
+export const CONTENT_REVISED = "2026-12-24T00:00:00Z";
 
 /** Last revision of the legal notice (/legal and /{es,fr,de}/legal). Bump when its text changes. */
 export const LEGAL_REVISED = "2026-12-20T00:00:00Z";

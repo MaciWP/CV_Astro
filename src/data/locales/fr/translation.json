@@ -1,7 +1,7 @@
 {
   "header": {
     "fullName": "Oriol Macias",
-    "jobTitle": "Développeur Backend Senior | IoT Industriel, Intégrations & IA",
+    "jobTitle": "Développeur Backend Senior Python/Django | IA appliquée (agents LLM, MCP)",
     "summary": "Développeur backend fort de plus de 8 ans d'expérience, spécialisé en Python/Django et API REST, intégrant des protocoles industriels (SNMP, Modbus, BACnet) dans l'infrastructure de centres de données. Actuellement, je travaille avec l'IA au quotidien : comme outil et en intégrant des LLM dans des produits réels.",
     "photoAlt": "Oriol Macias - Ingénieur Backend",
     "email": "Email",
@@ -15,8 +15,8 @@
     "locationShort": "Madrid",
     "relocation": "Ouvert à la relocalisation en Suisse",
     "relocationShort": "Ouvert à CH",
-    "noticePeriod": "Disponible immédiatement",
-    "noticePeriodShort": "Immédiate",
+    "noticePeriod": "Disponible avec un préavis de 15 jours",
+    "noticePeriodShort": "Préavis de 15 jours",
     "bornIn": "Né en",
     "coverLetterShort": "Lettre"
   },

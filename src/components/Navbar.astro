@@ -59,8 +59,8 @@ const languageOptions = [
                 <span class="font-medium tracking-tight whitespace-nowrap">Oriol Macias</span>
             </a>
 
-            <!-- Social links (desktop) -->
-            <div class="hidden md:flex items-center gap-3">
+            <!-- Social links (desktop): from xl up, so the nav fits at 1024px -->
+            <div class="hidden xl:flex items-center gap-3">
                 <a
                     href={profile.github}
                     target="_blank"
@@ -83,7 +83,7 @@ const languageOptions = [
         </div>
 
         <!-- Desktop Navigation -->
-        <ul class="hidden md:flex justify-center space-x-1" id="desktop-nav">
+        <ul class="hidden lg:flex justify-center space-x-1" id="desktop-nav">
             {translatedNavItems.map((item) => (
                 <li class="shrink-0">
                     <a
@@ -183,7 +183,7 @@ const languageOptions = [
             <!-- Mobile Menu Button -->
             <button
                 id="mobile-menu-button"
-                class="md:hidden p-2 rounded-none hover:bg-gray-100 dark:hover:bg-gray-800 focus:outline-hidden transition-colors"
+                class="lg:hidden p-2 rounded-none hover:bg-gray-100 dark:hover:bg-gray-800 focus:outline-hidden transition-colors"
                 aria-label={uiTexts.openMenu}
                 aria-expanded="false"
                 aria-controls="mobile-menu"
@@ -199,7 +199,7 @@ const languageOptions = [
     <!-- Mobile Navigation Menu -->
     <div
         id="mobile-menu"
-        class="md:hidden hidden absolute left-0 right-0 px-4 pt-2 pb-4 bg-white dark:bg-dark-primary border-b border-light-border dark:border-dark-border shadow-lg"
+        class="lg:hidden hidden absolute left-0 right-0 px-4 pt-2 pb-4 bg-white dark:bg-dark-primary border-b border-light-border dark:border-dark-border shadow-lg"
     >
         <div class="flex flex-col space-y-3">
             {translatedNavItems.map((item) => (

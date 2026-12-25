@@ -43,7 +43,7 @@ export const homeCopy: Record<HomeLang, HomeCopy> = {
       },
       {
         "question": "When can you start?",
-        "answer": "I am available immediately, with no notice period, so I can start as soon as we agree on a date."
+        "answer": "I need to give 15 days' notice."
       }
     ],
     "regionalLabel": "Regional profiles",
@@ -84,7 +84,7 @@ export const homeCopy: Record<HomeLang, HomeCopy> = {
       },
       {
         "question": "¿Cuándo puedes empezar?",
-        "answer": "Tengo disponibilidad inmediata, sin período de preaviso, así que puedo empezar en cuanto acordemos una fecha."
+        "answer": "Tengo que dar 15 días de preaviso."
       }
     ],
     "regionalLabel": "Perfiles regionales",
@@ -125,7 +125,7 @@ export const homeCopy: Record<HomeLang, HomeCopy> = {
       },
       {
         "question": "Quand pouvez-vous commencer ?",
-        "answer": "Je suis disponible immédiatement, sans préavis, et je peux donc commencer dès que nous convenons d'une date."
+        "answer": "J'ai un préavis de 15 jours."
       }
     ],
     "regionalLabel": "Profils régionaux",
@@ -166,7 +166,7 @@ export const homeCopy: Record<HomeLang, HomeCopy> = {
       },
       {
         "question": "Wann können Sie anfangen?",
-        "answer": "Ich bin sofort verfügbar, ohne Kündigungsfrist, und kann beginnen, sobald wir einen Termin vereinbaren."
+        "answer": "Meine Kündigungsfrist beträgt 15 Tage."
       }
     ],
     "regionalLabel": "Regionale Profile",

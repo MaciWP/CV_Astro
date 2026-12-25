@@ -1,7 +1,7 @@
 {
   "header": {
     "fullName": "Oriol Macias",
-    "jobTitle": "Senior Backend | Industrie-IoT, Integrationen & KI",
+    "jobTitle": "Senior Backend Python/Django | Angewandte KI (LLM-Agenten, MCP)",
     "summary": "Backend-Entwickler mit über 8 Jahren Erfahrung, spezialisiert auf Python/Django und REST-APIs sowie die Integration industrieller Protokolle (SNMP, Modbus, BACnet) in die Rechenzentrumsinfrastruktur. Derzeit arbeite ich täglich mit KI – als Werkzeug und durch die Integration von LLMs in echte Produkte.",
     "photoAlt": "Oriol Macias - Backend-Ingenieur",
     "email": "E-Mail",
@@ -15,8 +15,8 @@
     "locationShort": "Madrid",
     "relocation": "Offen für Umzug in die Schweiz",
     "relocationShort": "Offen für CH",
-    "noticePeriod": "Sofort verfügbar",
-    "noticePeriodShort": "Sofort",
+    "noticePeriod": "Verfügbar mit 15 Tagen Kündigungsfrist",
+    "noticePeriodShort": "15 Tage Kündigungsfrist",
     "bornIn": "Geboren",
     "coverLetterShort": "Anschreiben"
   },

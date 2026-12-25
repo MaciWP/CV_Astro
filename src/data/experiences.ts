@@ -21,14 +21,15 @@ const experiencesData = [
         company: "Bjumper",
         companyUrl: "https://www.bjumper.com/",
         period: {
-            en: "2018 - Present",
-            es: "2018 - Actualidad",
-            fr: "2018 - Présent",
-            de: "2018 - Heute"
+            en: "2019 - Present",
+            es: "2019 - Actualidad",
+            fr: "2019 - Présent",
+            de: "2019 - Heute"
         },
         keyResponsibilities: {
             en: [
                 "Design, development, and maintenance of integration solutions between industrial protocols (SNMP, Modbus, BACnet, etc.) or external applications (PowerIQ, HPE IMC, Invision, VMware, etc.) and DCIM platforms (iTRACS, ITA, DCE, etc.)",
+                "Backend development, as part of the team, of Binora, a multi-tenant SaaS in Django for data-center management: data replication across tenants, workflow versioning, bulk asset import, its OpenAPI contract and its MCP server",
                 "Development of scalable, agnostic microservices for data extraction, transformation, and loading (ETL) using REST APIs",
                 "Participated in 8+ operational projects using agile methodologies (Kanban, Scrum)",
                 "Used C#, Python, JavaScript, .NET (Framework & Core), Django, and Django REST Framework",
@@ -36,6 +37,7 @@ const experiencesData = [
             ],
             es: [
                 "Diseño, desarrollo y mantenimiento de soluciones de integración entre protocolos industriales (SNMP, Modbus, BACnet, etc.) o aplicaciones externas (PowerIQ, HPE IMC, Invision, VMware, etc.) y plataformas DCIM (iTRACS, ITA, DCE, etc.)",
+                "Desarrollo backend, dentro del equipo, de Binora, un SaaS multi-tenant en Django para la gestión de centros de datos: replicación de datos entre tenants, versionado de flujos de trabajo, importación masiva de activos, su contrato OpenAPI y su servidor MCP",
                 "Desarrollo de microservicios escalables y agnósticos para extracción, transformación y carga de datos (ETL) utilizando APIs REST",
                 "Participación en más de 8 proyectos operativos utilizando metodologías ágiles (Kanban, Scrum)",
                 "Uso de C#, Python, JavaScript, .NET (Framework y Core), Django y Django REST Framework",
@@ -43,6 +45,7 @@ const experiencesData = [
             ],
             fr: [
                 "Conception, développement et maintenance de solutions d'intégration entre protocoles industriels (SNMP, Modbus, BACnet, etc.) ou applications externes (PowerIQ, HPE IMC, Invision, VMware, etc.) et plateformes DCIM (iTRACS, ITA, DCE, etc.)",
+                "Développement backend, au sein de l'équipe, de Binora, un SaaS multi-tenant en Django pour la gestion de centres de données : réplication des données entre tenants, versionnement des workflows, import en masse d'actifs, contrat OpenAPI et serveur MCP",
                 "Développement de microservices évolutifs et agnostiques pour l'extraction, la transformation et le chargement de données (ETL) utilisant des API REST",
                 "Participation à plus de 8 projets opérationnels utilisant des méthodologies agiles (Kanban, Scrum)",
                 "Utilisation de C#, Python, JavaScript, .NET (Framework & Core), Django et Django REST Framework",
@@ -50,6 +53,7 @@ const experiencesData = [
             ],
             de: [
                 "Entwurf, Entwicklung und Wartung von Integrationslösungen zwischen industriellen Protokollen (SNMP, Modbus, BACnet, etc.) oder externen Anwendungen (PowerIQ, HPE IMC, Invision, VMware, etc.) und DCIM-Plattformen (iTRACS, ITA, DCE, etc.)",
+                "Backend-Entwicklung im Team von Binora, einem mandantenfähigen Django-SaaS für Rechenzentren: Datenreplikation zwischen Mandanten, Versionierung von Workflows, Massenimport von Assets, OpenAPI-Vertrag und MCP-Server",
                 "Entwicklung skalierbarer, agnostischer Microservices für Datenextraktion, -transformation und -laden (ETL) mit REST-APIs",
                 "Teilnahme an über 8 operativen Projekten mit agilen Methoden (Kanban, Scrum)",
                 "Verwendung von C#, Python, JavaScript, .NET (Framework & Core), Django und Django REST Framework",
