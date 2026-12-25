@@ -1,4 +1,4 @@
-# Oriol Macias — Backend Developer
+# Oriol Macias — Senior Python/Django Backend Engineer, Applied AI (LLM agents, MCP)
 
 > Backend developer with 8+ years of experience, specialized in Python/Django and REST APIs, with industrial protocol integration (SNMP, Modbus, BACnet) and DCIM platform work across data-center infrastructure. Currently integrating LLMs into real products and building his own AI engineering tooling. Based in Madrid (Spain); EU citizen, eligible for a Swiss B-permit; open to relocating to Switzerland.
 
@@ -7,6 +7,7 @@ From systems administration to backend engineering. For the past several years I
 
 **Experience**
 - **Senior Backend Developer** — Bjumper (2019–Present)
+  - Backend development, as part of the team, of Binora, a multi-tenant SaaS in Django for data-center management: data replication across tenants, workflow versioning, bulk asset import, its OpenAPI contract and its MCP server
   - Industrial protocol integration: SNMP, Modbus, BACnet
   - Bidirectional integrations between heterogeneous systems and DCIM platforms (e.g. iTRACS)
   - ETL microservices and REST APIs (Django REST Framework, FastAPI)

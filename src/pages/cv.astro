@@ -38,7 +38,7 @@ try {
 }
 
 // Keep it to ~2 pages: cap bullets per role (early-career is the collapsed one).
-const respCap = (job: { collapsible?: boolean }) => (job.collapsible ? 3 : 4);
+const respCap = (job: { collapsible?: boolean }) => (job.collapsible ? 3 : 5);
 const achCap = (job: { collapsible?: boolean }) => (job.collapsible ? 0 : 2);
 
 const proTitles = professional.map((p) => p.title).join(', ');
